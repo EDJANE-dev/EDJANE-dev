@@ -1,17 +1,30 @@
-# Olá, sou a Edjane Caetano de Souza 👋
+<div align="center">
 
-Estudo **Sistemas de Informação na UNIFEV** e busco um **estágio remoto em TI** com foco em back-end, automação ou análise de dados.
+![Python](https://img.shields.io/badge/PYTHON-102844?style=for-the-badge&logo=python&logoColor=F5CD82) ![SQL](https://img.shields.io/badge/SQL-F5CD82?style=for-the-badge&logo=sqlite&logoColor=102844) ![Automação](https://img.shields.io/badge/AUTOMAÇÃO-102844?style=for-the-badge)
 
-Sou formada em Administração e Matemática. Na secretaria escolar, trabalhei com compras, pagamentos e prestação de contas. Essa experiência me trouxe uma pergunta que hoje orienta meus estudos em tecnologia: como automatizar conferências repetitivas sem perder de vista os detalhes que precisam de atenção?
+# Edjane Caetano de Souza
+
+**Sistemas de Informação · UNIFEV**　|　Busco estágio remoto em TI
+
+[Portfólio](https://edjane-dev.github.io/)　·　[LinkedIn](https://www.linkedin.com/in/edjane-caetano-de-souza-b4345943)
+
+</div>
+
+Sou formada em Administração e Matemática. Na secretaria escolar, trabalhei com compras, pagamentos e prestação de contas. Essa experiência orienta meus estudos em back-end, automação e análise de dados.
+
+## Conferência de pagamentos
+
+Como distinguir uma compra parcelada de um possível pagamento em duplicidade? [Este projeto em Python](https://github.com/EDJANE-dev/conferencia-pagamentos) cruza dois arquivos CSV e gera um relatório para revisão.
+
+| Cenário fictício | Resultado |
+|---|---|
+| Compra de R$ 100 paga em parcelas de R$ 30 e R$ 70 | Total confere |
+| Compra de R$ 80 com dois pagamentos de R$ 80 | Possível duplicidade e valor divergente |
+
+[Explorar a demonstração](https://edjane-dev.github.io/) · [Consultar os testes](https://github.com/EDJANE-dev/conferencia-pagamentos/blob/main/test_conferir.py)
 
 ## O que estou estudando
 
-- **Python** para ler planilhas e identificar registros duplicados.
-- **SQL** para relacionar dados de compras e pagamentos e encontrar divergências.
-- **HTML, CSS e JavaScript** para criar interfaces que facilitem a consulta dos resultados.
-
-## Próximo projeto · Conferência de pagamentos
-
-Quero criar uma ferramenta que compare duas planilhas fictícias de compras e pagamentos. A primeira versão deverá sinalizar pagamentos em duplicidade e diferenças de valor, indicando quais registros precisam de revisão.
-
-[Converse comigo no LinkedIn](https://www.linkedin.com/in/edjane-caetano-de-souza-b4345943)
+- **Python** para automatizar conferências de planilhas.
+- **SQL** para relacionar compras e pagamentos.
+- **HTML, CSS e JavaScript** para criar interfaces de consulta.
