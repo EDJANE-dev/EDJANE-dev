@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, sou a Edjane Caetano de Souza 👋
 
-<!--
-**EDJANE-dev/EDJANE-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudo **Sistemas de Informação na UNIFEV** e busco um **estágio remoto em TI** com foco em back-end, automação ou análise de dados.
 
-Here are some ideas to get you started:
+Sou formada em Administração e Matemática. Na secretaria escolar, trabalhei com compras, pagamentos e prestação de contas. Essa experiência me trouxe uma pergunta que hoje orienta meus estudos em tecnologia: como automatizar conferências repetitivas sem perder de vista os detalhes que precisam de atenção?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que estou estudando
+
+- **Python** para ler planilhas e identificar registros duplicados.
+- **SQL** para relacionar dados de compras e pagamentos e encontrar divergências.
+- **HTML, CSS e JavaScript** para criar interfaces que facilitem a consulta dos resultados.
+
+## Próximo projeto · Conferência de pagamentos
+
+Quero criar uma ferramenta que compare duas planilhas fictícias de compras e pagamentos. A primeira versão deverá sinalizar pagamentos em duplicidade e diferenças de valor, indicando quais registros precisam de revisão.
+
+[Converse comigo no LinkedIn](https://www.linkedin.com/in/edjane-caetano-de-souza-b4345943)
