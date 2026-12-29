@@ -32,7 +32,17 @@ Criei a CAETRIX para explorar dois temas que conheço de perto, a organização 
 
 [Experimentar as demonstrações com dados fictícios](https://caetrix-demos-interativas.ableapple32768.chatgpt.site/)
 
-**Em planejamento** · Organizar anexos do Outlook no OneDrive e registrar os recebimentos no Excel com Power Automate. O primeiro teste será verificar o tratamento de arquivos com nomes repetidos.
+## Power Automate · Plano de teste para anexos
+
+Estou planejando um fluxo para guardar anexos do Outlook no OneDrive e registrar cada recebimento no Excel. O desafio é evitar que arquivos com o mesmo nome sejam sobrescritos.
+
+| Teste com dados fictícios | Resultado esperado |
+|---|---|
+| Receber dois e-mails diferentes com um anexo chamado `pedido.pdf` em cada um | Preservar os dois arquivos e registrar duas origens distintas |
+| Reprocessar a mesma mensagem com o mesmo anexo | Manter apenas um registro para aquele anexo |
+| Receber uma mensagem sem anexos | Encerrar o fluxo sem criar arquivo nem linha vazia |
+
+A chave proposta combina o identificador da mensagem com o do anexo. A implementação e a validação desses testes ainda estão pendentes.
 
 ## O que estou estudando
 
