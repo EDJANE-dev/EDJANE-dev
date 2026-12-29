@@ -23,6 +23,17 @@ Como distinguir uma compra parcelada de um possível pagamento em duplicidade? [
 
 [Explorar a demonstração](https://edjane-dev.github.io/) · [Consultar os testes](https://github.com/EDJANE-dev/conferencia-pagamentos/blob/main/test_conferir.py)
 
+## CAETRIX · Projetos independentes
+
+Criei a CAETRIX para explorar dois temas que conheço de perto, a organização financeira e a educação.
+
+- **Finance Beauty** — simule um atendimento e veja quanto sobra depois dos custos.
+- **CAETRIX Edu** — teste uma regra de estoque e receba uma explicação da resposta.
+
+[Experimentar as demonstrações com dados fictícios](https://caetrix-demos-interativas.ableapple32768.chatgpt.site/)
+
+**Em planejamento** · Organizar anexos do Outlook no OneDrive e registrar os recebimentos no Excel com Power Automate. O primeiro teste será verificar o tratamento de arquivos com nomes repetidos.
+
 ## O que estou estudando
 
 - **Python** para automatizar conferências de planilhas.
