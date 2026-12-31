@@ -6,11 +6,20 @@
 
 **Sistemas de Informação · UNIFEV**　|　Busco estágio remoto em TI
 
-[Portfólio](https://edjane-dev.github.io/)　·　[LinkedIn](https://www.linkedin.com/in/edjane-caetano-de-souza-b4345943)
+[Portfólio](https://edjane-dev.github.io/)　·　[LinkedIn](https://www.linkedin.com/in/edjane-caetano-de-souza-b4345943)　·　[Projetos no LinkedIn](https://www.linkedin.com/in/edjane-caetano-de-souza-b4345943/details/projects/)
 
 </div>
 
 Sou formada em Administração e Matemática. Na secretaria escolar, trabalhei com compras, pagamentos e prestação de contas. Essa experiência orienta meus estudos em back-end, automação e análise de dados.
+
+## Portfólio técnico — entregas e estágio de desenvolvimento
+
+| Projeto | Situação | Evidência |
+|---|---|---|
+| Conferência de pagamentos | Demonstração e código disponíveis | [Código e testes](https://github.com/EDJANE-dev/conferencia-pagamentos) · [Demonstração](https://edjane-dev.github.io/) |
+| CAETRIX Finance Beauty | Protótipo em desenvolvimento | [Simulador com dados fictícios](https://caetrix-demos-interativas.ableapple32768.chatgpt.site/) |
+| CAETRIX Edu | Demonstração educacional | [Desafio interativo](https://caetrix-demos-interativas.ableapple32768.chatgpt.site/) |
+| Automação de documentos | Planejamento e casos de teste; implementação pendente | Plano de teste abaixo |
 
 ## Conferência de pagamentos
 
@@ -20,6 +29,8 @@ Como distinguir uma compra parcelada de um possível pagamento em duplicidade? [
 |---|---|
 | Compra de R$ 100 paga em parcelas de R$ 30 e R$ 70 | Total confere |
 | Compra de R$ 80 com dois pagamentos de R$ 80 | Possível duplicidade e valor divergente |
+
+Verificação técnica em 31/12/2026: quatro testes automatizados aprovados; seis referências processadas, quatro sinalizadas para revisão; relatório gerado idêntico ao exemplo versionado.
 
 [Explorar a demonstração](https://edjane-dev.github.io/) · [Consultar os testes](https://github.com/EDJANE-dev/conferencia-pagamentos/blob/main/test_conferir.py)
 
